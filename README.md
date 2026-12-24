@@ -1,4 +1,4 @@
-# Hi, I'm Efty
+# Hi, I'm Md. Iftekharul Islam(Efty)
 
 I'm a Computer Science student and React & MERN stack developer focused on building practical, user-friendly web applications.
 
