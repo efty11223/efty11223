@@ -6,9 +6,9 @@ CSE student and React & MERN developer building web apps with AI & computer visi
 
 | Project | What it is | Tech |
 |---|---|---|
-| [BookFish](#) | Full-stack bookstore concept with editorial UI | React, Node.js, MongoDB |
+| [BookFish](https://github.com/efty11223/BookFish-a-Book-store-page.git) | Full-stack bookstore concept with editorial UI | React, Node.js, MongoDB |
 | [The Daily Brief](#) | News website redesign focused on clean reading | React, UI Design |
-| [Amusing](#) | Discord music bot running on Azure VM | Node.js, Discord.js |
+| [Amusing](https://github.com/efty11223/Amusing-music-bot.git) | Discord music bot running on Azure VM | Node.js, Discord.js |
 
 
 ## Stack
