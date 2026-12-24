@@ -10,7 +10,7 @@ I'm focused on strengthening my full-stack skills, building portfolio projects, 
 
 ## Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)
+[![LinkedIn](https://www.linkedin.com/in/md-iftekharul-islam-3279343ab/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/efty11223)
 
 ## Tech Stack
