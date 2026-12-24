@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Efty
 
-<!--
-**efty11223/efty11223** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student and React & MERN developer building web apps with AI & computer vision.
 
-Here are some ideas to get you started:
+## Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is | Tech |
+|---|---|---|
+| [BookFish](#) | Full-stack bookstore concept with editorial UI | React, Node.js, MongoDB |
+| [The Daily Brief](#) | News website redesign focused on clean reading | React, UI Design |
+| [Amusing](#) | Discord music bot running on Azure VM | Node.js, Discord.js |
+| [Waste Detection](#) | YOLO oriented bounding boxes for waste objects | Python, YOLO26 |
+
+## Stack
+React • Node.js • Express • MongoDB • Python • YOLO
+
+## Currently
+Strengthening my MERN skills and exploring practical AI features for web apps.
